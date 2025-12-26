@@ -1,0 +1,18 @@
+#include "resource.h"
+#include <afxres.h>
+
+IDR_MAINFRAME MENU PRELOAD DISCARDABLE 
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "打开图像",                 ID_FILE_OPEN_IMAGE
+        MENUITEM "寻找圆斑",                 ID_FILE_FIND_CIRCLE
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                    ID_APP_EXIT
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About",                   ID_APP_ABOUT
+    END
+END
+
